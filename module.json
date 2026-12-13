@@ -1,0 +1,47 @@
+{
+  "id": "heroes-unbound-roll-call",
+  "title": "Heroes Unbound - Roll Call",
+  "description": "A library of pre-generated heroes, villains, and NPCs for Heroes Unbound.",
+  "version": "2.1.0",
+  "authors": [
+    {
+      "name": "Aldo J. Regalado"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "heroes-unbound-d10",
+        "type": "requires",
+        "compatibility": {
+          "minimum": "9.34.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "roll-call",
+      "label": "Roll Call",
+      "path": "packs/roll-call",
+      "type": "Actor",
+      "system": "heroes-unbound-d10",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/AKADragonfly/heroes-unbound-roll-call",
+  "manifest": "https://raw.githubusercontent.com/AKADragonfly/heroes-unbound-roll-call/main/module.json",
+  "download": "https://github.com/AKADragonfly/heroes-unbound-roll-call/releases/latest/download/heroes-unbound-roll-call.zip",
+  "license": "",
+  "readme": "",
+  "bugs": "",
+  "changelog": ""
+}
